@@ -1,0 +1,90 @@
+.cl1 img{
+    text-align: end;
+    margin-top: 250px;
+}
+.box{
+    width:400px;
+    height:50px;
+    margin-left:700px;
+    margin-top:-500px
+}
+.cl1{
+    
+    display: flex;
+    align-items:end;
+    padding:20px;
+    background-color: antiquewhite;
+    border:5px solid;
+    border-radius:12px;
+    width:400px;
+    margin:30px;
+    
+}
+body
+{
+    margin-left:100px;
+    margin-right:100px;
+    margin-top:50px;
+    margin-bottom:50px;
+    background-color: sandybrown;
+}
+#head1{
+    font-size:150px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+
+    
+}
+#img{
+display: flex;
+align-items:start;
+}
+
+#head2{
+    font-size:50px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+}
+
+.cl2{
+    border:5px solid;
+    border-radius:5px;
+    width:200px;
+    background-color:cornsilk;
+    color:darkred;
+}
+#head3{
+    font-size:50px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+}
+#head4{
+    font-size:50px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+}
+
+a{
+
+    color:darkred;
+    font-size:x-large;
+    text-decoration: wavy;
+    margin-right:1100px;
+    font-weight:100px;
+    cursor: cell;
+}
+.clll{
+    
+    margin-right:500px;
+    margin-left:5px;
+}
+.cll2{
+    margin-right:-5px;
+}
+.cl3{
+    color:darkred;
+}

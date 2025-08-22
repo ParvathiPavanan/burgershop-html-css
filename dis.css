@@ -1,0 +1,29 @@
+
+#head5{
+    font-size:100px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+}
+body{
+    background-color:sandybrown;
+    margin-left:100px;
+    margin-right:100px;
+    margin-top:50px;
+    margin-bottom:50px;
+    
+}
+#aa{
+    margin-left:500px; 
+    cursor:cell;
+}
+
+
+    a{
+    color:darkred;
+    font-size:x-large;
+    text-decoration: wavy;
+    cursor: cell;
+    
+}
+    
